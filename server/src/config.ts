@@ -239,6 +239,7 @@ if (networkIssues.length > 0) {
  * Exported so tests can exercise the logic without calling process.exit.
  */
 export function mainnetSafetyViolations(cfg: typeof parsed.data): string[] {
+  if (!cfg) return ["Environment configuration could not be parsed"];
   if (cfg.STELLAR_NETWORK !== "mainnet") return [];
 
   const violations: string[] = [];
