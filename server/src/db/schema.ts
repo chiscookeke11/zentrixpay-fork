@@ -1,16 +1,15 @@
 import {
+  boolean,
   check,
+  index,
+  integer,
+  jsonb,
   pgEnum,
   pgTable,
   serial,
   text,
   timestamp,
-  integer,
-  boolean,
-  jsonb,
-  index,
   uniqueIndex,
-  serial,
 } from "drizzle-orm/pg-core";
 import { sql } from "drizzle-orm";
 import { createId } from "@paralleldrive/cuid2";
